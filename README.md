@@ -2,7 +2,7 @@
 
 Serveur de chat en temps réel avec WebSocket et authentification par token (exercice post-cours 2).
 
-<p align="center">
+<p align="left">
   <img src="./assets/burtonws.gif" alt="Demo" width="800">
 </p>
 
